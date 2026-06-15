@@ -21,11 +21,18 @@ func _physics_process(delta: float) -> void:
 
 
 func update_animations():
+	if not is_on_floor():
+		if velocity.y < 0:
+			animate_sprite_2d.play("jump")
+		else:
+			animate_sprite_2d.play("fall")
+		return
+
 	if velocity.x != 0:
 		animate_sprite_2d.play("run")
 	else:
 		animate_sprite_2d.play("idle")
-	
+
 func jump(delta):
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = -jump_speet
