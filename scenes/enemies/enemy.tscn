@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ctrh2x10lhvkk"]
+
+[ext_resource type="Script" uid="uid://bbwtplpxvca6h" path="res://scenes/enemies/enemy.gd" id="1_6xk8f"]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1518953441]
+script = ExtResource("1_6xk8f")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1495080817]
+position = Vector2(0, -1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=309785993]
+
+[node name="Hurtbox" type="Area2D" parent="." unique_id=628419142]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=535068424]
